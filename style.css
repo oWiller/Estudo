@@ -1,0 +1,16 @@
+body{
+    background-color: aquamarine;
+    border: 3px solid #1d03e0;
+    padding: 10px;
+    margin: 20px 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+h1{
+    color: #1d03e0;
+    font-size: 2em;
+    margin-bottom: 10px;
+    border:  2px solid #1d03e0;
+    padding: 1px;
+}
