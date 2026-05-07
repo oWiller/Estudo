@@ -1,0 +1,28 @@
+body 
+{
+background-color:gray
+
+}
+
+li
+{
+    color: white;
+    font-size: 20px;
+}
+th
+{
+    color: white;
+    font-size: 20px;
+}
+table
+{
+    color:rgb(26, 4, 223);
+    font-size: 20px;
+    background-color:rgb(123, 155, 134);
+    width:30%;
+}
+caption
+{
+    background-color: lightgrey;
+    font-size: 30px;
+}
